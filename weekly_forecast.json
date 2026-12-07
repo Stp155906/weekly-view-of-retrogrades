@@ -1,299 +1,6 @@
 {
     "weekly_forecast": [
         {
-            "date": "2026-12-06",
-            "retrogrades": [
-                {
-                    "date": "2026-12-06",
-                    "body": "Saturn"
-                },
-                {
-                    "date": "2026-12-06",
-                    "body": "Uranus"
-                },
-                {
-                    "date": "2026-12-06",
-                    "body": "Neptune"
-                }
-            ],
-            "aspects": [
-                {
-                    "planet1": "mercury",
-                    "planet2": "venus",
-                    "aspect": "semi-sextile",
-                    "angle": 28.375196897294813,
-                    "meaning": "Potential Energy"
-                },
-                {
-                    "planet1": "mercury",
-                    "planet2": "mars",
-                    "aspect": "square",
-                    "angle": 85.74654053262853,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "mercury",
-                    "planet2": "jupiter",
-                    "aspect": "square",
-                    "angle": 92.51825758429959,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "mercury",
-                    "planet2": "uranus",
-                    "aspect": "opposition",
-                    "angle": 176.20615030214617,
-                    "meaning": "Balancing Energy"
-                },
-                {
-                    "planet1": "venus",
-                    "planet2": "mercury",
-                    "aspect": "semi-sextile",
-                    "angle": 28.375196897294813,
-                    "meaning": "Potential Energy"
-                },
-                {
-                    "planet1": "venus",
-                    "planet2": "mars",
-                    "aspect": "sextile",
-                    "angle": 57.371343635333716,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "venus",
-                    "planet2": "jupiter",
-                    "aspect": "sextile",
-                    "angle": 64.14306068700478,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "venus",
-                    "planet2": "jupiter",
-                    "aspect": "quintile",
-                    "angle": 64.14306068700478,
-                    "meaning": "Expressing Energy"
-                },
-                {
-                    "planet1": "venus",
-                    "planet2": "uranus",
-                    "aspect": "inconjunct",
-                    "angle": 147.83095340485136,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "mercury",
-                    "aspect": "square",
-                    "angle": 85.74654053262853,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "venus",
-                    "aspect": "sextile",
-                    "angle": 57.371343635333716,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "jupiter",
-                    "aspect": "conjunction",
-                    "angle": 6.771717051671061,
-                    "meaning": "Merging Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "saturn",
-                    "aspect": "inconjunct",
-                    "angle": 145.7622356509985,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "uranus",
-                    "aspect": "square",
-                    "angle": 90.45960976951764,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "mars",
-                    "planet2": "neptune",
-                    "aspect": "inconjunct",
-                    "angle": 152.0890504883989,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "mercury",
-                    "aspect": "square",
-                    "angle": 92.51825758429959,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "venus",
-                    "aspect": "sextile",
-                    "angle": 64.14306068700478,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "venus",
-                    "aspect": "quintile",
-                    "angle": 64.14306068700478,
-                    "meaning": "Expressing Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "mars",
-                    "aspect": "conjunction",
-                    "angle": 6.771717051671061,
-                    "meaning": "Merging Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "saturn",
-                    "aspect": "sesquiquadrate",
-                    "angle": 138.99051859932743,
-                    "meaning": "Dynamic Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "uranus",
-                    "aspect": "square",
-                    "angle": 83.68789271784658,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "jupiter",
-                    "planet2": "neptune",
-                    "aspect": "inconjunct",
-                    "angle": 145.31733343672784,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "saturn",
-                    "planet2": "mars",
-                    "aspect": "inconjunct",
-                    "angle": 145.7622356509985,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "saturn",
-                    "planet2": "jupiter",
-                    "aspect": "sesquiquadrate",
-                    "angle": 138.99051859932743,
-                    "meaning": "Dynamic Energy"
-                },
-                {
-                    "planet1": "saturn",
-                    "planet2": "uranus",
-                    "aspect": "sextile",
-                    "angle": 55.302625881480864,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "saturn",
-                    "planet2": "neptune",
-                    "aspect": "conjunction",
-                    "angle": 6.326814837400379,
-                    "meaning": "Merging Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "mercury",
-                    "aspect": "opposition",
-                    "angle": 176.20615030214617,
-                    "meaning": "Balancing Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "venus",
-                    "aspect": "inconjunct",
-                    "angle": 147.83095340485136,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "mars",
-                    "aspect": "square",
-                    "angle": 90.45960976951764,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "jupiter",
-                    "aspect": "square",
-                    "angle": 83.68789271784658,
-                    "meaning": "Conflicting Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "saturn",
-                    "aspect": "sextile",
-                    "angle": 55.302625881480864,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "uranus",
-                    "planet2": "neptune",
-                    "aspect": "sextile",
-                    "angle": 61.62944071888124,
-                    "meaning": "Collaborating Energy"
-                },
-                {
-                    "planet1": "neptune",
-                    "planet2": "mars",
-                    "aspect": "inconjunct",
-                    "angle": 152.0890504883989,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "neptune",
-                    "planet2": "jupiter",
-                    "aspect": "inconjunct",
-                    "angle": 145.31733343672784,
-                    "meaning": "Disrupting Energy"
-                },
-                {
-                    "planet1": "neptune",
-                    "planet2": "saturn",
-                    "aspect": "conjunction",
-                    "angle": 6.326814837400379,
-                    "meaning": "Merging Energy"
-                },
-                {
-                    "planet1": "neptune",
-                    "planet2": "uranus",
-                    "aspect": "sextile",
-                    "angle": 61.62944071888124,
-                    "meaning": "Collaborating Energy"
-                }
-            ],
-            "recommendations": {
-                "do": [
-                    "Recognize and integrate subtle energies",
-                    "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
-                    "Adjust your plans to accommodate new insights",
-                    "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
-                ],
-                "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
-                    "Ignore group dynamics",
-                    "Become rigid in your approach",
-                    "Overlook minor details"
-                ]
-            }
-        },
-        {
             "date": "2026-12-07",
             "retrogrades": [
                 {
@@ -565,24 +272,24 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         },
@@ -858,24 +565,24 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         },
@@ -1151,24 +858,24 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         },
@@ -1416,24 +1123,24 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         },
@@ -1681,24 +1388,24 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         },
@@ -1928,31 +1635,282 @@
             ],
             "recommendations": {
                 "do": [
-                    "Recognize and integrate subtle energies",
                     "Collaborate with others and share ideas",
-                    "Seek balance in conflicts",
-                    "Focus on unity and harmony",
-                    "Stay flexible and adaptable",
                     "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
                     "Express your creativity and unique ideas",
-                    "Work through challenges constructively"
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
                 ],
                 "dont": [
-                    "Take extreme positions",
-                    "Ignore small issues that could grow",
-                    "Avoid conflicts or procrastinate",
-                    "Suppress your individuality",
-                    "Miss opportunities for cooperation",
                     "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
                     "Become rigid in your approach",
-                    "Overlook minor details"
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
+                ]
+            }
+        },
+        {
+            "date": "2026-12-13",
+            "retrogrades": [
+                {
+                    "date": "2026-12-13",
+                    "body": "Jupiter"
+                },
+                {
+                    "date": "2026-12-13",
+                    "body": "Uranus"
+                },
+                {
+                    "date": "2026-12-13",
+                    "body": "Neptune"
+                }
+            ],
+            "aspects": [
+                {
+                    "planet1": "mercury",
+                    "planet2": "venus",
+                    "aspect": "semi-sextile",
+                    "angle": 33.91421868456422,
+                    "meaning": "Potential Energy"
+                },
+                {
+                    "planet1": "mercury",
+                    "planet2": "mars",
+                    "aspect": "square",
+                    "angle": 94.22025983168137,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "mercury",
+                    "planet2": "uranus",
+                    "aspect": "opposition",
+                    "angle": 187.17192605008685,
+                    "meaning": "Balancing Energy"
+                },
+                {
+                    "planet1": "venus",
+                    "planet2": "mercury",
+                    "aspect": "semi-sextile",
+                    "angle": 33.91421868456422,
+                    "meaning": "Potential Energy"
+                },
+                {
+                    "planet1": "venus",
+                    "planet2": "mars",
+                    "aspect": "sextile",
+                    "angle": 60.306041147117156,
+                    "meaning": "Collaborating Energy"
+                },
+                {
+                    "planet1": "venus",
+                    "planet2": "jupiter",
+                    "aspect": "quintile",
+                    "angle": 69.2066468410637,
+                    "meaning": "Expressing Energy"
+                },
+                {
+                    "planet1": "venus",
+                    "planet2": "uranus",
+                    "aspect": "inconjunct",
+                    "angle": 153.25770736552263,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "mars",
+                    "planet2": "mercury",
+                    "aspect": "square",
+                    "angle": 94.22025983168137,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "mars",
+                    "planet2": "venus",
+                    "aspect": "sextile",
+                    "angle": 60.306041147117156,
+                    "meaning": "Collaborating Energy"
+                },
+                {
+                    "planet1": "mars",
+                    "planet2": "saturn",
+                    "aspect": "inconjunct",
+                    "angle": 147.99122231898235,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "mars",
+                    "planet2": "uranus",
+                    "aspect": "square",
+                    "angle": 92.95166621840548,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "mars",
+                    "planet2": "neptune",
+                    "aspect": "inconjunct",
+                    "angle": 154.31286007527873,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "jupiter",
+                    "planet2": "venus",
+                    "aspect": "quintile",
+                    "angle": 69.2066468410637,
+                    "meaning": "Expressing Energy"
+                },
+                {
+                    "planet1": "jupiter",
+                    "planet2": "saturn",
+                    "aspect": "sesquiquadrate",
+                    "angle": 139.0906166250358,
+                    "meaning": "Dynamic Energy"
+                },
+                {
+                    "planet1": "jupiter",
+                    "planet2": "uranus",
+                    "aspect": "square",
+                    "angle": 84.05106052445893,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "jupiter",
+                    "planet2": "neptune",
+                    "aspect": "inconjunct",
+                    "angle": 145.4122543813322,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "saturn",
+                    "planet2": "mars",
+                    "aspect": "inconjunct",
+                    "angle": 147.99122231898235,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "saturn",
+                    "planet2": "jupiter",
+                    "aspect": "sesquiquadrate",
+                    "angle": 139.0906166250358,
+                    "meaning": "Dynamic Energy"
+                },
+                {
+                    "planet1": "saturn",
+                    "planet2": "uranus",
+                    "aspect": "sextile",
+                    "angle": 55.03955610057687,
+                    "meaning": "Collaborating Energy"
+                },
+                {
+                    "planet1": "saturn",
+                    "planet2": "neptune",
+                    "aspect": "conjunction",
+                    "angle": 6.321637756296383,
+                    "meaning": "Merging Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "mercury",
+                    "aspect": "opposition",
+                    "angle": 187.17192605008685,
+                    "meaning": "Balancing Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "venus",
+                    "aspect": "inconjunct",
+                    "angle": 153.25770736552263,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "mars",
+                    "aspect": "square",
+                    "angle": 92.95166621840548,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "jupiter",
+                    "aspect": "square",
+                    "angle": 84.05106052445893,
+                    "meaning": "Conflicting Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "saturn",
+                    "aspect": "sextile",
+                    "angle": 55.03955610057687,
+                    "meaning": "Collaborating Energy"
+                },
+                {
+                    "planet1": "uranus",
+                    "planet2": "neptune",
+                    "aspect": "sextile",
+                    "angle": 61.36119385687325,
+                    "meaning": "Collaborating Energy"
+                },
+                {
+                    "planet1": "neptune",
+                    "planet2": "mars",
+                    "aspect": "inconjunct",
+                    "angle": 154.31286007527873,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "neptune",
+                    "planet2": "jupiter",
+                    "aspect": "inconjunct",
+                    "angle": 145.4122543813322,
+                    "meaning": "Disrupting Energy"
+                },
+                {
+                    "planet1": "neptune",
+                    "planet2": "saturn",
+                    "aspect": "conjunction",
+                    "angle": 6.321637756296383,
+                    "meaning": "Merging Energy"
+                },
+                {
+                    "planet1": "neptune",
+                    "planet2": "uranus",
+                    "aspect": "sextile",
+                    "angle": 61.36119385687325,
+                    "meaning": "Collaborating Energy"
+                }
+            ],
+            "recommendations": {
+                "do": [
+                    "Collaborate with others and share ideas",
+                    "Adjust your plans to accommodate new insights",
+                    "Focus on unity and harmony",
+                    "Seek balance in conflicts",
+                    "Express your creativity and unique ideas",
+                    "Stay flexible and adaptable",
+                    "Work through challenges constructively",
+                    "Recognize and integrate subtle energies"
+                ],
+                "dont": [
+                    "Ignore group dynamics",
+                    "Avoid conflicts or procrastinate",
+                    "Become rigid in your approach",
+                    "Ignore small issues that could grow",
+                    "Suppress your individuality",
+                    "Overlook minor details",
+                    "Take extreme positions",
+                    "Miss opportunities for cooperation"
                 ]
             }
         }
     ],
     "notifications": [
         {
-            "upcoming_retrograde_alert": "Saturn retrograde on 2026-12-06, Uranus retrograde on 2026-12-06, Neptune retrograde on 2026-12-06, Saturn retrograde on 2026-12-07, Uranus retrograde on 2026-12-07, Neptune retrograde on 2026-12-07, Saturn retrograde on 2026-12-08, Uranus retrograde on 2026-12-08, Neptune retrograde on 2026-12-08, Saturn retrograde on 2026-12-09, Uranus retrograde on 2026-12-09, Neptune retrograde on 2026-12-09, Saturn retrograde on 2026-12-10, Uranus retrograde on 2026-12-10, Neptune retrograde on 2026-12-10, Saturn retrograde on 2026-12-11, Uranus retrograde on 2026-12-11, Neptune retrograde on 2026-12-11, Uranus retrograde on 2026-12-12, Neptune retrograde on 2026-12-12",
+            "upcoming_retrograde_alert": "Saturn retrograde on 2026-12-07, Uranus retrograde on 2026-12-07, Neptune retrograde on 2026-12-07, Saturn retrograde on 2026-12-08, Uranus retrograde on 2026-12-08, Neptune retrograde on 2026-12-08, Saturn retrograde on 2026-12-09, Uranus retrograde on 2026-12-09, Neptune retrograde on 2026-12-09, Saturn retrograde on 2026-12-10, Uranus retrograde on 2026-12-10, Neptune retrograde on 2026-12-10, Saturn retrograde on 2026-12-11, Uranus retrograde on 2026-12-11, Neptune retrograde on 2026-12-11, Uranus retrograde on 2026-12-12, Neptune retrograde on 2026-12-12, Jupiter retrograde on 2026-12-13, Uranus retrograde on 2026-12-13, Neptune retrograde on 2026-12-13",
             "daily_tip": "Reflect on the influences of the retrogrades."
         }
     ],
